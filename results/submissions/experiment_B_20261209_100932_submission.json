@@ -1,0 +1,1502 @@
+{
+  "schema_version": 1,
+  "prism_version": "1.10.0",
+  "created": "2026-12-10T08:19:15.409790",
+  "experiment_id": "experiment_B_20261209_100932",
+  "compat_hash": "81a97669b66f7318e1fe0ea7a5f2423cc38a704401b1b7573868b1a9157e98e2",
+  "versions": {
+    "constitution": "1.3.0",
+    "protocol": "1.4.0",
+    "runner": "native-win:8.3.27.2342",
+    "syntax_analyzer": "bsl-ls 0.29.0"
+  },
+  "models": [
+    "Qwen3.8 Flash Next UD-Q4_K_XL (локально)"
+  ],
+  "result": {
+    "experiment_id": "experiment_B_20261209_100932",
+    "evaluator_id": "auto_l1",
+    "edition": "core",
+    "leaderboard_view": "quality",
+    "runner": "native-win:8.3.27.2342",
+    "onec_executor": "native-win:8.3.27.2342",
+    "syntax_analyzer": "bsl-ls 0.29.0",
+    "protocol_version": "1.4.0",
+    "constitution_version": "1.3.0",
+    "tasks": [
+      {
+        "task_id": "B10",
+        "model_id": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+        "model_name": "Qwen3.8 Flash Next UD-Q4_K_XL (локально)",
+        "runs": [
+          {
+            "run_index": 0,
+            "response_hash": "c876a4862ba6556c63bc7412b4eea5378372c43b773a91d7374419987c5ab8c9",
+            "scores": {
+              "S": 10,
+              "M": 0.0,
+              "O": null,
+              "P": null,
+              "Q": 5.0
+            },
+            "bands": {
+              "M": 0,
+              "P": null
+            },
+            "detail": {
+              "S": {
+                "root_causes": 0,
+                "instrument": "1С /CheckModules",
+                "engine_parsed": true,
+                "errors": []
+              },
+              "M": {
+                "status": "ok",
+                "passed": 0,
+                "total": 3,
+                "log": "тест1 ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(19)}: Ошибка при вызове метода контекста (Выполнить): {(6, 24)}: Синтаксическая ошибка \"ИЕРАРХИЯ\"\nНоменклатура.Ссылка <<?>>ИЕРАРХИЯ &Группа; тест2 ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(19)}: Ошибка при вызове метода контекста (Выполнить): {(6, 24)}: Синтаксическая ошибка \"ИЕРАРХИЯ\"\nНоменклатура.Ссылка <<?>>ИЕРАРХИЯ &Группа; тест3 ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(19)}: Ошибка при вызове метода контекста (Выполнить): {(6, 24)}: Синтаксическая ошибка \"ИЕРАРХИЯ\"\nНоменклатура.Ссылка <<?>>ИЕРАРХИЯ &Группа;",
+                "platform_errors": [
+                  "Ошибка при вызове метода контекста (Выполнить)"
+                ],
+                "platform_error_tests": 0,
+                "run_key": "fc74d5a387d1def9da1a69fc2e43a5a603cb5464897cdfdff91ec824f550ec91",
+                "db_touched": true,
+                "unverified_tests": 3,
+                "compile_error_lines": [],
+                "compile_errors": [],
+                "entry_point": "ПолучитьКонечныеЭлементыНоменклатуры",
+                "infra_detail": "create=0, load=0, update=0, check=0, enterprise=0",
+                "compiler_exit": null,
+                "band": 0
+              },
+              "O": {
+                "growth": null,
+                "p_opt": 0.0,
+                "metric": "",
+                "counts": [],
+                "sizes": [],
+                "entry_point": null,
+                "note": "замер не состоялся на размере базы 20: КЛИЕНТ_ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(19)}: Ошибка при вызове метода контекста (Выполнить): {(6, 24)}: Син",
+                "leg": "O-исп-B"
+              },
+              "P": {
+                "reason": "не измерено: ни один тест не дошёл до обращения к метаданным",
+                "unmeasured": "query_never_parsed",
+                "total": 3,
+                "unverified_tests": 3,
+                "log": "тест1 ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(19)}: Ошибка при вызове метода контекста (Выполнить): {(6, 24)}: Синтаксическая ошибка \"ИЕРАРХИЯ\"\nНоменклатура.Ссылка <<?>>ИЕРАРХИЯ &Группа; тест2 ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(19)}: Ошибка при вызове метода контекста (Выполнить): {(6, 24)}: Синтаксическая ошибка \"ИЕРАРХИЯ\"\nНоменклатура.Ссылка <<?>>ИЕРАРХИЯ &Группа; тест3 ИСКЛЮЧЕНИЕ"
+              },
+              "coverage": {
+                "measured": 2,
+                "applicable": 4
+              }
+            }
+          }
+        ]
+      },
+      {
+        "task_id": "B11",
+        "model_id": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+        "model_name": "Qwen3.8 Flash Next UD-Q4_K_XL (локально)",
+        "runs": [
+          {
+            "run_index": 0,
+            "response_hash": "d1efac8524dae74f01bfb0b6a669ac1f42d006230e77b83d02697fc4b3096534",
+            "scores": {
+              "S": 10,
+              "M": 0.0,
+              "O": null,
+              "P": 0.0,
+              "Q": 3.33
+            },
+            "bands": {
+              "M": 0,
+              "P": 0
+            },
+            "detail": {
+              "S": {
+                "root_causes": 0,
+                "instrument": "1С /CheckModules",
+                "engine_parsed": true,
+                "errors": []
+              },
+              "M": {
+                "status": "ok",
+                "passed": 0,
+                "total": 4,
+                "log": "тест1 ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(10)}: Метод объекта не обнаружен (ПолучитьОстатки); тест2 ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(10)}: Метод объекта не обнаружен (ПолучитьОстатки); тест3 ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(10)}: Метод объекта не обнаружен (ПолучитьОстатки); тест4 ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(10)}: Метод объекта не обнаружен (ПолучитьОстатки);",
+                "platform_errors": [
+                  "Метод объекта не обнаружен"
+                ],
+                "platform_error_tests": 4,
+                "run_key": "f22d33c4e0dc33709a36bf3660467b6bd81db3422aacad4682efc35d61053422",
+                "db_touched": false,
+                "unverified_tests": 0,
+                "compile_error_lines": [],
+                "compile_errors": [],
+                "entry_point": "ДостаточноТовараНаСкладе",
+                "infra_detail": "create=0, load=0, update=0, check=0, enterprise=0",
+                "compiler_exit": null,
+                "band": 0
+              },
+              "O": {
+                "weighted": 0,
+                "count": 0,
+                "codes": [],
+                "leg": "O-авто",
+                "gated_by_m": true,
+                "note": "оптимальность не оцениваем — задача не решена (M<5)"
+              },
+              "P": {
+                "db_touched": false,
+                "clean_share": 0.0,
+                "clean": 0,
+                "judged": 4,
+                "total": 4,
+                "unverified_tests": 0,
+                "platform_error_tests": 4,
+                "platform_errors": [
+                  "Метод объекта не обнаружен"
+                ],
+                "band": 0
+              },
+              "coverage": {
+                "measured": 3,
+                "applicable": 4
+              }
+            }
+          }
+        ]
+      },
+      {
+        "task_id": "B12",
+        "model_id": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+        "model_name": "Qwen3.8 Flash Next UD-Q4_K_XL (локально)",
+        "runs": [
+          {
+            "run_index": 0,
+            "response_hash": "8dc6dfd43db0f9d5b6edb3c07ef3e2272646c2bc7d891d32e8e576ec93c86481",
+            "scores": {
+              "S": 6,
+              "M": 0.0,
+              "O": null,
+              "P": null,
+              "Q": 3.0
+            },
+            "bands": {
+              "M": 0,
+              "P": null
+            },
+            "detail": {
+              "S": {
+                "root_causes": 1,
+                "instrument": "1С /CheckModules",
+                "engine_parsed": false,
+                "errors": [
+                  "Переменная не определена (СправочникСсылка)"
+                ]
+              },
+              "M": {
+                "status": "candidate_error",
+                "passed": 0,
+                "total": 0,
+                "log": "Переменная не определена (СправочникСсылка)",
+                "platform_errors": [],
+                "platform_error_tests": 0,
+                "run_key": "b7dabc7340533828d4467c8eba05a5c9d047ec52c37a690a8c6018c58a337ce6",
+                "db_touched": null,
+                "unverified_tests": 0,
+                "compile_error_lines": [
+                  3
+                ],
+                "compile_errors": [
+                  "Переменная не определена (СправочникСсылка)"
+                ],
+                "entry_point": "ПроверитьУникальностьИНН",
+                "infra_detail": "модуль кандидата не компилируется | create=0, load=0, update=0, check=101",
+                "compiler_exit": null,
+                "band": 0
+              },
+              "O": {
+                "growth": null,
+                "p_opt": 0.0,
+                "metric": "",
+                "counts": [],
+                "sizes": [],
+                "entry_point": null,
+                "note": "замер не состоялся на размере базы 20: ",
+                "leg": "O-исп-B"
+              },
+              "P": {
+                "reason": "не измерено: модуль не дошёл до базы, модуль кандидата не компилируется | create=0, load=0, update=0, check=101",
+                "unmeasured": "candidate_error",
+                "log": "Переменная не определена (СправочникСсылка)"
+              },
+              "coverage": {
+                "measured": 2,
+                "applicable": 4
+              }
+            }
+          }
+        ]
+      },
+      {
+        "task_id": "B13",
+        "model_id": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+        "model_name": "Qwen3.8 Flash Next UD-Q4_K_XL (локально)",
+        "runs": [
+          {
+            "run_index": 0,
+            "response_hash": "90b1073072653378c6c06896ac976ad35fc43303c7d41ec776d41f679b220661",
+            "scores": {
+              "S": 10,
+              "M": 10.0,
+              "O": 10,
+              "P": 10.0,
+              "Q": 10.0
+            },
+            "bands": {
+              "M": 10,
+              "P": 10
+            },
+            "detail": {
+              "S": {
+                "root_causes": 0,
+                "instrument": "1С /CheckModules",
+                "engine_parsed": true,
+                "errors": []
+              },
+              "M": {
+                "status": "ok",
+                "passed": 3,
+                "total": 3,
+                "log": "",
+                "platform_errors": [],
+                "platform_error_tests": 0,
+                "run_key": "3fec662aae77c11c57a31f24785de7e1da9602e0a8055096f40e449ce3c5c480",
+                "db_touched": true,
+                "unverified_tests": 0,
+                "compile_error_lines": [],
+                "compile_errors": [],
+                "entry_point": "ПеревестиКоличествоВБазовуюЕдиницу",
+                "infra_detail": "",
+                "compiler_exit": null,
+                "band": 10
+              },
+              "O": {
+                "weighted": 0,
+                "count": 0,
+                "codes": [],
+                "leg": "O-авто"
+              },
+              "P": {
+                "db_touched": true,
+                "clean_share": 1.0,
+                "clean": 3,
+                "judged": 3,
+                "total": 3,
+                "unverified_tests": 0,
+                "platform_error_tests": 0,
+                "platform_errors": [],
+                "band": 10
+              },
+              "coverage": {
+                "measured": 4,
+                "applicable": 4
+              }
+            }
+          }
+        ]
+      },
+      {
+        "task_id": "B14",
+        "model_id": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+        "model_name": "Qwen3.8 Flash Next UD-Q4_K_XL (локально)",
+        "runs": [
+          {
+            "run_index": 0,
+            "response_hash": "9e0676ac5df8efc4441ed14c8a17644d025d6084c65a062e656011a32285cf3b",
+            "scores": {
+              "S": 10,
+              "M": 0.0,
+              "O": null,
+              "P": 0.0,
+              "Q": 3.33
+            },
+            "bands": {
+              "M": 0,
+              "P": 0
+            },
+            "detail": {
+              "S": {
+                "root_causes": 0,
+                "instrument": "1С /CheckModules",
+                "engine_parsed": true,
+                "errors": []
+              },
+              "M": {
+                "status": "ok",
+                "passed": 0,
+                "total": 3,
+                "log": "тест1 ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(52)}: Ошибка при вызове метода контекста (Выполнить): {(3, 33)}: Поле не найдено \"ТоварыНаСкладахОстатки.ВНаличии\"\nСУММА(ТоварыНаСкладахОстатки.<<?>>ВНаличии) КАК ВНаличии,; тест2 ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(52)}: Ошибка при вызове метода контекста (Выполнить): {(3, 33)}: Поле не найдено \"ТоварыНаСкладахОстатки.ВНаличии\"\nСУММА(ТоварыНаСкладахОстатки.<<?>>ВНаличии) КАК ВНаличии,; тест3 ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(52)}: Ошибка при вызове метода контекста (Выполнить): {(3, 33)}: Поле не найдено \"ТоварыНаСкладахОстатки.ВНаличии\"\nСУММА(ТоварыНаСкладахОстатки.<<?>>ВНаличии) КАК ВНаличии,;",
+                "platform_errors": [
+                  "Поле не найдено",
+                  "Ошибка при вызове метода контекста (Выполнить)"
+                ],
+                "platform_error_tests": 3,
+                "run_key": "26cb7a929ba7ae1c23b86427658dfa03246f86589e1866444c9d5e8b89fd67f6",
+                "db_touched": false,
+                "unverified_tests": 0,
+                "compile_error_lines": [],
+                "compile_errors": [],
+                "entry_point": "РассчитатьСвободныйОстаток",
+                "infra_detail": "create=0, load=0, update=0, check=0, enterprise=0",
+                "compiler_exit": null,
+                "band": 0
+              },
+              "O": {
+                "growth": null,
+                "p_opt": 0.0,
+                "metric": "",
+                "counts": [],
+                "sizes": [],
+                "entry_point": null,
+                "note": "замер не состоялся на размере базы 20: КЛИЕНТ_ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(52)}: Ошибка при вызове метода контекста (Выполнить): {(3, 33)}: Пол",
+                "leg": "O-исп-B"
+              },
+              "P": {
+                "db_touched": false,
+                "clean_share": 0.0,
+                "clean": 0,
+                "judged": 3,
+                "total": 3,
+                "unverified_tests": 0,
+                "platform_error_tests": 3,
+                "platform_errors": [
+                  "Поле не найдено",
+                  "Ошибка при вызове метода контекста (Выполнить)"
+                ],
+                "band": 0
+              },
+              "coverage": {
+                "measured": 3,
+                "applicable": 4
+              }
+            }
+          }
+        ]
+      },
+      {
+        "task_id": "B15",
+        "model_id": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+        "model_name": "Qwen3.8 Flash Next UD-Q4_K_XL (локально)",
+        "runs": [
+          {
+            "run_index": 0,
+            "response_hash": "fd48a95b91c7932c09c830466ca582bc4dff266b1c922434e1535c02f8695fa8",
+            "scores": {
+              "S": 10,
+              "M": 0.0,
+              "O": null,
+              "P": 0.0,
+              "Q": 3.33
+            },
+            "bands": {
+              "M": 0,
+              "P": 0
+            },
+            "detail": {
+              "S": {
+                "root_causes": 0,
+                "instrument": "1С /CheckModules",
+                "engine_parsed": true,
+                "errors": []
+              },
+              "M": {
+                "status": "ok",
+                "passed": 0,
+                "total": 3,
+                "log": "тест1 ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(15)}: Ошибка при вызове метода контекста (Выполнить): {(5, 71)}: Неверные параметры \"РегистрНакопления.Продажи.Обороты, 3\"\nРегистрНакопления.Продажи.Обороты(&НачалоПериода, &КонецПериода, , <<?>>Номенклатура) КАК ПродажиОбороты; тест2 ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(15)}: Ошибка при вызове метода контекста (Выполнить): {(5, 71)}: Неверные параметры \"РегистрНакопления.Продажи.Обороты, 3\"\nРегистрНакопления.Продажи.Обороты(&НачалоПериода, &КонецПериода, , <<?>>Номенклатура) КАК ПродажиОбороты; тест3 ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(15)}: Ошибка при вызове метода контекста (Выполнить): {(5, 71)}: Неверные параметры \"РегистрНакопления.Продажи.Обороты, 3\"\nРегистрНакопления.Продажи.Обороты(&НачалоПериода, &КонецПериода, , <<?>>Номенклатура) КАК ПродажиОбороты;",
+                "platform_errors": [
+                  "Ошибка при вызове метода контекста (Выполнить)"
+                ],
+                "platform_error_tests": 3,
+                "run_key": "913e565f9c45a8322948f8688c7471da547d4aa4246e76eb6c0abdd394922a1c",
+                "db_touched": false,
+                "unverified_tests": 0,
+                "compile_error_lines": [],
+                "compile_errors": [],
+                "entry_point": "ABCКлассификация",
+                "infra_detail": "create=0, load=0, update=0, check=0, enterprise=0",
+                "compiler_exit": null,
+                "band": 0
+              },
+              "O": {
+                "growth": null,
+                "p_opt": 0.0,
+                "metric": "",
+                "counts": [],
+                "sizes": [],
+                "entry_point": null,
+                "note": "замер не состоялся на размере базы 20: КЛИЕНТ_ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(15)}: Ошибка при вызове метода контекста (Выполнить): {(5, 71)}: Нев",
+                "leg": "O-исп-B"
+              },
+              "P": {
+                "db_touched": false,
+                "clean_share": 0.0,
+                "clean": 0,
+                "judged": 3,
+                "total": 3,
+                "unverified_tests": 0,
+                "platform_error_tests": 3,
+                "platform_errors": [
+                  "Ошибка при вызове метода контекста (Выполнить)"
+                ],
+                "band": 0
+              },
+              "coverage": {
+                "measured": 3,
+                "applicable": 4
+              }
+            }
+          }
+        ]
+      },
+      {
+        "task_id": "B16",
+        "model_id": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+        "model_name": "Qwen3.8 Flash Next UD-Q4_K_XL (локально)",
+        "runs": [
+          {
+            "run_index": 0,
+            "response_hash": "7617c663b1907c39696b921d1ba94b1fcc1d32c071b07302bfcd08efcc1116f8",
+            "scores": {
+              "S": 10,
+              "M": 6.7,
+              "O": 10,
+              "P": 10.0,
+              "Q": 9.18
+            },
+            "bands": {
+              "M": 6,
+              "P": 10
+            },
+            "detail": {
+              "S": {
+                "root_causes": 0,
+                "instrument": "1С /CheckModules",
+                "engine_parsed": true,
+                "errors": []
+              },
+              "M": {
+                "status": "ok",
+                "passed": 2,
+                "total": 3,
+                "log": "тест2 FAIL (ожидался Д-200, получено );",
+                "platform_errors": [],
+                "platform_error_tests": 0,
+                "run_key": "471f54d71adfed7dae0bc2078233eda3b9a370b73132e895d6b97bdd653cd568",
+                "db_touched": true,
+                "unverified_tests": 0,
+                "compile_error_lines": [],
+                "compile_errors": [],
+                "entry_point": "ПолучитьДействующийДоговор",
+                "infra_detail": "create=0, load=0, update=0, check=0, enterprise=0",
+                "compiler_exit": null,
+                "band": 6
+              },
+              "O": {
+                "growth": 0.0,
+                "p_opt": 0.0,
+                "metric": "sdbl",
+                "counts": [
+                  2,
+                  2
+                ],
+                "sizes": [
+                  20,
+                  80
+                ],
+                "entry_point": null,
+                "note": "",
+                "leg": "O-исп-B"
+              },
+              "P": {
+                "db_touched": true,
+                "clean_share": 1.0,
+                "clean": 3,
+                "judged": 3,
+                "total": 3,
+                "unverified_tests": 0,
+                "platform_error_tests": 0,
+                "platform_errors": [],
+                "band": 10
+              },
+              "coverage": {
+                "measured": 4,
+                "applicable": 4
+              }
+            }
+          }
+        ]
+      },
+      {
+        "task_id": "B17",
+        "model_id": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+        "model_name": "Qwen3.8 Flash Next UD-Q4_K_XL (локально)",
+        "runs": [
+          {
+            "run_index": 0,
+            "response_hash": "fd1afb626763c02019088d69558d75f78283c23512df6f680064fabc93727851",
+            "scores": {
+              "S": 10,
+              "M": 0.0,
+              "O": null,
+              "P": 0.0,
+              "Q": 3.33
+            },
+            "bands": {
+              "M": 0,
+              "P": 0
+            },
+            "detail": {
+              "S": {
+                "root_causes": 0,
+                "instrument": "1С /CheckModules",
+                "engine_parsed": true,
+                "errors": []
+              },
+              "M": {
+                "status": "ok",
+                "passed": 0,
+                "total": 3,
+                "log": "тест1 ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(17)}: Ошибка при вызове метода контекста (Выполнить): {(2, 52)}: Поле не найдено \"ВзаиморасчетыОстатки.Сумма\"\nЕСТЬNULL(СУММА(ВЫБОР КОГДА ВзаиморасчетыОстатки.<<?>>Сумма > 0 ТОГДА ВзаиморасчетыОстатки.Сумма ИНАЧЕ 0 КОНЕЦ), 0) КАК Долг; тест2 ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(17)}: Ошибка при вызове метода контекста (Выполнить): {(2, 52)}: Поле не найдено \"ВзаиморасчетыОстатки.Сумма\"\nЕСТЬNULL(СУММА(ВЫБОР КОГДА ВзаиморасчетыОстатки.<<?>>Сумма > 0 ТОГДА ВзаиморасчетыОстатки.Сумма ИНАЧЕ 0 КОНЕЦ), 0) КАК Долг; тест3 ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(17)}: Ошибка при вызове метода контекста (Выполнить): {(2, 52)}: Поле не найдено \"ВзаиморасчетыОстатки.Сумма\"\nЕСТЬNULL(СУММА(ВЫБОР КОГДА ВзаиморасчетыОстатки.<<?>>Сумма > 0 ТОГДА ВзаиморасчетыОстатки.Сумма ИНАЧЕ 0 КОНЕЦ), 0) КАК Долг;",
+                "platform_errors": [
+                  "Поле не найдено",
+                  "Ошибка при вызове метода контекста (Выполнить)"
+                ],
+                "platform_error_tests": 3,
+                "run_key": "e672d84883767f7a0c73c1921788accd6f9514cd31ed411124bb8cdbe0ece34e",
+                "db_touched": false,
+                "unverified_tests": 0,
+                "compile_error_lines": [],
+                "compile_errors": [],
+                "entry_point": "СуммарныйДолгКонтрагента",
+                "infra_detail": "create=0, load=0, update=0, check=0, enterprise=0",
+                "compiler_exit": null,
+                "band": 0
+              },
+              "O": {
+                "growth": null,
+                "p_opt": 0.0,
+                "metric": "",
+                "counts": [],
+                "sizes": [],
+                "entry_point": null,
+                "note": "замер не состоялся на размере базы 20: КЛИЕНТ_ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(17)}: Ошибка при вызове метода контекста (Выполнить): {(2, 52)}: Пол",
+                "leg": "O-исп-B"
+              },
+              "P": {
+                "db_touched": false,
+                "clean_share": 0.0,
+                "clean": 0,
+                "judged": 3,
+                "total": 3,
+                "unverified_tests": 0,
+                "platform_error_tests": 3,
+                "platform_errors": [
+                  "Поле не найдено",
+                  "Ошибка при вызове метода контекста (Выполнить)"
+                ],
+                "band": 0
+              },
+              "coverage": {
+                "measured": 3,
+                "applicable": 4
+              }
+            }
+          }
+        ]
+      },
+      {
+        "task_id": "B18",
+        "model_id": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+        "model_name": "Qwen3.8 Flash Next UD-Q4_K_XL (локально)",
+        "runs": [
+          {
+            "run_index": 0,
+            "response_hash": "3ffcf29871a93570d0aa87b1b612eed63a70597f4b20b7bbbb0d9b7850862a95",
+            "scores": {
+              "S": 6,
+              "M": 0.0,
+              "O": null,
+              "P": null,
+              "Q": 3.0
+            },
+            "bands": {
+              "M": 0,
+              "P": null
+            },
+            "detail": {
+              "S": {
+                "root_causes": 1,
+                "instrument": "1С /CheckModules",
+                "engine_parsed": false,
+                "errors": [
+                  "Переменная не определена (Константа)"
+                ]
+              },
+              "M": {
+                "status": "candidate_error",
+                "passed": 0,
+                "total": 0,
+                "log": "Переменная не определена (Константа)",
+                "platform_errors": [],
+                "platform_error_tests": 0,
+                "run_key": "c220c34402b752ad1a1fdda3c2419e1a17f8d77b25a771e7e7e9e071bc239707",
+                "db_touched": null,
+                "unverified_tests": 0,
+                "compile_error_lines": [
+                  2
+                ],
+                "compile_errors": [
+                  "Переменная не определена (Константа)"
+                ],
+                "entry_point": "ВыделитьНДС",
+                "infra_detail": "модуль кандидата не компилируется | create=0, load=0, update=0, check=101",
+                "compiler_exit": null,
+                "band": 0
+              },
+              "O": {
+                "reason": "O-авто(B): код не исполнился (статус candidate_error) → N/A",
+                "leg": "O-авто",
+                "run_status": "candidate_error"
+              },
+              "P": {
+                "reason": "не измерено: модуль не дошёл до базы, модуль кандидата не компилируется | create=0, load=0, update=0, check=101",
+                "unmeasured": "candidate_error",
+                "log": "Переменная не определена (Константа)"
+              },
+              "coverage": {
+                "measured": 2,
+                "applicable": 4
+              }
+            }
+          }
+        ]
+      },
+      {
+        "task_id": "B19",
+        "model_id": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+        "model_name": "Qwen3.8 Flash Next UD-Q4_K_XL (локально)",
+        "runs": [
+          {
+            "run_index": 0,
+            "response_hash": "701bda68b54d9d48823d42a18c5a81ac94bcf7b6cebb46cf13c991338b7e3574",
+            "scores": {
+              "S": 10,
+              "M": 0.0,
+              "O": null,
+              "P": 0.0,
+              "Q": 3.33
+            },
+            "bands": {
+              "M": 0,
+              "P": 0
+            },
+            "detail": {
+              "S": {
+                "root_causes": 0,
+                "instrument": "1С /CheckModules",
+                "engine_parsed": true,
+                "errors": []
+              },
+              "M": {
+                "status": "ok",
+                "passed": 0,
+                "total": 3,
+                "log": "тест1 ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(2)}: Метод объекта не обнаружен (Значение); тест2 ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(2)}: Метод объекта не обнаружен (Значение); тест3 ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(2)}: Метод объекта не обнаружен (Значение);",
+                "platform_errors": [
+                  "Метод объекта не обнаружен"
+                ],
+                "platform_error_tests": 3,
+                "run_key": "94c5cb717386e822aa592202f7711b85dce86a1aa19ecd1abb59b6bc81baacfa",
+                "db_touched": false,
+                "unverified_tests": 0,
+                "compile_error_lines": [],
+                "compile_errors": [],
+                "entry_point": "ПолучитьСальдоПоСчету",
+                "infra_detail": "create=0, load=0, update=0, check=0, enterprise=0",
+                "compiler_exit": null,
+                "band": 0
+              },
+              "O": {
+                "weighted": 0,
+                "count": 0,
+                "codes": [],
+                "leg": "O-авто",
+                "gated_by_m": true,
+                "note": "оптимальность не оцениваем — задача не решена (M<5)"
+              },
+              "P": {
+                "db_touched": false,
+                "clean_share": 0.0,
+                "clean": 0,
+                "judged": 3,
+                "total": 3,
+                "unverified_tests": 0,
+                "platform_error_tests": 3,
+                "platform_errors": [
+                  "Метод объекта не обнаружен"
+                ],
+                "band": 0
+              },
+              "coverage": {
+                "measured": 3,
+                "applicable": 4
+              }
+            }
+          }
+        ]
+      },
+      {
+        "task_id": "B1",
+        "model_id": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+        "model_name": "Qwen3.8 Flash Next UD-Q4_K_XL (локально)",
+        "runs": [
+          {
+            "run_index": 0,
+            "response_hash": "6950eb14dcb443145c7715e6eaada94681f5974fd63ec123d57b3ca530e167e1",
+            "scores": {
+              "S": 10,
+              "M": 0.0,
+              "O": null,
+              "P": 0.0,
+              "Q": 3.33
+            },
+            "bands": {
+              "M": 0,
+              "P": 0
+            },
+            "detail": {
+              "S": {
+                "root_causes": 0,
+                "instrument": "1С /CheckModules",
+                "engine_parsed": true,
+                "errors": []
+              },
+              "M": {
+                "status": "ok",
+                "passed": 0,
+                "total": 2,
+                "log": "тест1 ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(45)}: Ошибка при вызове метода контекста (Выполнить): {(3, 28)}: Поле не найдено \"ТоварыНаСкладахОстатки.ВНаличии\"\nТоварыНаСкладахОстатки.<<?>>ВНаличии КАК Остаток; тест2 ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(45)}: Ошибка при вызове метода контекста (Выполнить): {(3, 28)}: Поле не найдено \"ТоварыНаСкладахОстатки.ВНаличии\"\nТоварыНаСкладахОстатки.<<?>>ВНаличии КАК Остаток;",
+                "platform_errors": [
+                  "Поле не найдено",
+                  "Ошибка при вызове метода контекста (Выполнить)"
+                ],
+                "platform_error_tests": 2,
+                "run_key": "c3cab70c958ded718df382fe4a39188a1ae47ed418948812503f790aee748334",
+                "db_touched": false,
+                "unverified_tests": 0,
+                "compile_error_lines": [],
+                "compile_errors": [],
+                "entry_point": "ПолучитьОстаткиТоваровНаСкладе",
+                "infra_detail": "create=0, load=0, update=0, check=0, enterprise=0",
+                "compiler_exit": null,
+                "band": 0
+              },
+              "O": {
+                "growth": null,
+                "p_opt": 0.0,
+                "metric": "",
+                "counts": [],
+                "sizes": [],
+                "entry_point": null,
+                "note": "замер не состоялся на размере базы 20: КЛИЕНТ_ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(45)}: Ошибка при вызове метода контекста (Выполнить): {(3, 28)}: Пол",
+                "leg": "O-исп-B"
+              },
+              "P": {
+                "db_touched": false,
+                "clean_share": 0.0,
+                "clean": 0,
+                "judged": 2,
+                "total": 2,
+                "unverified_tests": 0,
+                "platform_error_tests": 2,
+                "platform_errors": [
+                  "Поле не найдено",
+                  "Ошибка при вызове метода контекста (Выполнить)"
+                ],
+                "band": 0
+              },
+              "coverage": {
+                "measured": 3,
+                "applicable": 4
+              }
+            }
+          }
+        ]
+      },
+      {
+        "task_id": "B20",
+        "model_id": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+        "model_name": "Qwen3.8 Flash Next UD-Q4_K_XL (локально)",
+        "runs": [
+          {
+            "run_index": 0,
+            "response_hash": "459a64a482e7fb7422ac6a36cbbccdb2d740be7695cf24d6e4bdbb5056640dcf",
+            "scores": {
+              "S": 10,
+              "M": 10.0,
+              "O": 6,
+              "P": 10.0,
+              "Q": 9.0
+            },
+            "bands": {
+              "M": 10,
+              "P": 10
+            },
+            "detail": {
+              "S": {
+                "root_causes": 0,
+                "instrument": "1С /CheckModules",
+                "engine_parsed": true,
+                "errors": []
+              },
+              "M": {
+                "status": "ok",
+                "passed": 3,
+                "total": 3,
+                "log": "",
+                "platform_errors": [],
+                "platform_error_tests": 0,
+                "run_key": "1ee8a1910b64b7c5d59073400e195c2a59fc44f16c0524de31f1d1929904e0e9",
+                "db_touched": true,
+                "unverified_tests": 0,
+                "compile_error_lines": [],
+                "compile_errors": [],
+                "entry_point": "ДебетовыйОборотПоКонтрагенту",
+                "infra_detail": "create=0, load=0, update=0, check=0, enterprise=0",
+                "compiler_exit": null,
+                "band": 10
+              },
+              "O": {
+                "weighted": 3.0,
+                "count": 2,
+                "codes": [
+                  "LogicalOrInTheWhereSectionOfQuery",
+                  "VirtualTableCallWithoutParameters"
+                ],
+                "leg": "O-авто"
+              },
+              "P": {
+                "db_touched": true,
+                "clean_share": 1.0,
+                "clean": 3,
+                "judged": 3,
+                "total": 3,
+                "unverified_tests": 0,
+                "platform_error_tests": 0,
+                "platform_errors": [],
+                "band": 10
+              },
+              "coverage": {
+                "measured": 4,
+                "applicable": 4
+              }
+            }
+          }
+        ]
+      },
+      {
+        "task_id": "B2",
+        "model_id": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+        "model_name": "Qwen3.8 Flash Next UD-Q4_K_XL (локально)",
+        "runs": [
+          {
+            "run_index": 0,
+            "response_hash": "45bd2c1b3d402da943de32155f6c7fc1504e8ad00d57b3eaf71ef452b15a132c",
+            "scores": {
+              "S": 10,
+              "M": 10.0,
+              "O": 10,
+              "P": 10.0,
+              "Q": 10.0
+            },
+            "bands": {
+              "M": 10,
+              "P": 10
+            },
+            "detail": {
+              "S": {
+                "root_causes": 0,
+                "instrument": "1С /CheckModules",
+                "engine_parsed": true,
+                "errors": []
+              },
+              "M": {
+                "status": "ok",
+                "passed": 3,
+                "total": 3,
+                "log": "",
+                "platform_errors": [],
+                "platform_error_tests": 0,
+                "run_key": "8521c931c2b89e0f7c8dfeef4b9deb28a7f3f96ba885857fcc6366698b4b3354",
+                "db_touched": true,
+                "unverified_tests": 0,
+                "compile_error_lines": [],
+                "compile_errors": [],
+                "entry_point": "ЗаполнитьЦеныТоваров",
+                "infra_detail": "create=0, load=0, update=0, check=0, enterprise=0",
+                "compiler_exit": null,
+                "band": 10
+              },
+              "O": {
+                "growth": 0.0,
+                "p_opt": 0.0,
+                "metric": "sdbl",
+                "counts": [
+                  4,
+                  4
+                ],
+                "sizes": [
+                  20,
+                  80
+                ],
+                "entry_point": null,
+                "note": "",
+                "leg": "O-исп-B"
+              },
+              "P": {
+                "db_touched": true,
+                "clean_share": 1.0,
+                "clean": 3,
+                "judged": 3,
+                "total": 3,
+                "unverified_tests": 0,
+                "platform_error_tests": 0,
+                "platform_errors": [],
+                "band": 10
+              },
+              "coverage": {
+                "measured": 4,
+                "applicable": 4
+              }
+            }
+          }
+        ]
+      },
+      {
+        "task_id": "B3",
+        "model_id": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+        "model_name": "Qwen3.8 Flash Next UD-Q4_K_XL (локально)",
+        "runs": [
+          {
+            "run_index": 0,
+            "response_hash": "123ff80d4983bc8bda8da3382c57e973590cac4f9c6a8d2bb0afa8492054a21d",
+            "scores": {
+              "S": 6,
+              "M": 0.0,
+              "O": null,
+              "P": null,
+              "Q": 3.0
+            },
+            "bands": {
+              "M": 0,
+              "P": null
+            },
+            "detail": {
+              "S": {
+                "root_causes": 1,
+                "instrument": "1С /CheckModules",
+                "engine_parsed": false,
+                "errors": [
+                  "Процедура или функция с указанным именем не определена (Округ)"
+                ]
+              },
+              "M": {
+                "status": "candidate_error",
+                "passed": 0,
+                "total": 0,
+                "log": "Процедура или функция с указанным именем не определена (Округ)",
+                "platform_errors": [],
+                "platform_error_tests": 0,
+                "run_key": "8794fbc812b5924a76ab3ae587fae9f4a9d9fdd1d560d3acbf445fc7404762ad",
+                "db_touched": null,
+                "unverified_tests": 0,
+                "compile_error_lines": [
+                  108
+                ],
+                "compile_errors": [
+                  "Процедура или функция с указанным именем не определена (Округ)"
+                ],
+                "entry_point": "СписаниеТоваровFIFO",
+                "infra_detail": "модуль кандидата не компилируется | create=0, load=0, update=0, check=101",
+                "compiler_exit": null,
+                "band": 0
+              },
+              "O": {
+                "growth": null,
+                "p_opt": 0.0,
+                "metric": "",
+                "counts": [],
+                "sizes": [],
+                "entry_point": null,
+                "note": "замер не состоялся на размере базы 20: ",
+                "leg": "O-исп-B"
+              },
+              "P": {
+                "reason": "не измерено: модуль не дошёл до базы, модуль кандидата не компилируется | create=0, load=0, update=0, check=101",
+                "unmeasured": "candidate_error",
+                "log": "Процедура или функция с указанным именем не определена (Округ)"
+              },
+              "coverage": {
+                "measured": 2,
+                "applicable": 4
+              }
+            }
+          }
+        ]
+      },
+      {
+        "task_id": "B4",
+        "model_id": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+        "model_name": "Qwen3.8 Flash Next UD-Q4_K_XL (локально)",
+        "runs": [
+          {
+            "run_index": 0,
+            "response_hash": "6178cd479a90a6420f14f5737197f58f76294f24d7e69e92d7dc0cc8dab06212",
+            "scores": {
+              "S": 10,
+              "M": 0.0,
+              "O": null,
+              "P": 0.0,
+              "Q": 3.33
+            },
+            "bands": {
+              "M": 0,
+              "P": 0
+            },
+            "detail": {
+              "S": {
+                "root_causes": 0,
+                "instrument": "1С /CheckModules",
+                "engine_parsed": true,
+                "errors": []
+              },
+              "M": {
+                "status": "ok",
+                "passed": 0,
+                "total": 3,
+                "log": "тест1 ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(48)}: Ошибка при вызове метода контекста (Выполнить): {(3, 28)}: Поле не найдено \"СтоимостьТоваровОстатки.Стоимость\"\nСтоимостьТоваровОстатки.<<?>>Стоимость КАК Стоимость,; тест2 ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(48)}: Ошибка при вызове метода контекста (Выполнить): {(3, 28)}: Поле не найдено \"СтоимостьТоваровОстатки.Стоимость\"\nСтоимостьТоваровОстатки.<<?>>Стоимость КАК Стоимость,; тест3 ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(48)}: Ошибка при вызове метода контекста (Выполнить): {(3, 28)}: Поле не найдено \"СтоимостьТоваровОстатки.Стоимость\"\nСтоимостьТоваровОстатки.<<?>>Стоимость КАК Стоимость,;",
+                "platform_errors": [
+                  "Поле не найдено",
+                  "Ошибка при вызове метода контекста (Выполнить)"
+                ],
+                "platform_error_tests": 3,
+                "run_key": "b4a2f1b6925bbe63e4ca48077287f56c8002e1639a43539b447d39e60f3c31b1",
+                "db_touched": false,
+                "unverified_tests": 0,
+                "compile_error_lines": [],
+                "compile_errors": [],
+                "entry_point": "РассчитатьСредневзвешеннуюСебестоимость",
+                "infra_detail": "create=0, load=0, update=0, check=0, enterprise=0",
+                "compiler_exit": null,
+                "band": 0
+              },
+              "O": {
+                "growth": null,
+                "p_opt": 0.0,
+                "metric": "",
+                "counts": [],
+                "sizes": [],
+                "entry_point": null,
+                "note": "замер не состоялся на размере базы 20: КЛИЕНТ_ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(48)}: Ошибка при вызове метода контекста (Выполнить): {(3, 28)}: Пол",
+                "leg": "O-исп-B"
+              },
+              "P": {
+                "db_touched": false,
+                "clean_share": 0.0,
+                "clean": 0,
+                "judged": 3,
+                "total": 3,
+                "unverified_tests": 0,
+                "platform_error_tests": 3,
+                "platform_errors": [
+                  "Поле не найдено",
+                  "Ошибка при вызове метода контекста (Выполнить)"
+                ],
+                "band": 0
+              },
+              "coverage": {
+                "measured": 3,
+                "applicable": 4
+              }
+            }
+          }
+        ]
+      },
+      {
+        "task_id": "B5",
+        "model_id": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+        "model_name": "Qwen3.8 Flash Next UD-Q4_K_XL (локально)",
+        "runs": [
+          {
+            "run_index": 0,
+            "response_hash": "1dc07a3942f5b0e16ae7b8323666d3545307b92d986ed7807b48c886564eed02",
+            "scores": {
+              "S": 6,
+              "M": 0.0,
+              "O": null,
+              "P": null,
+              "Q": 3.0
+            },
+            "bands": {
+              "M": 0,
+              "P": null
+            },
+            "detail": {
+              "S": {
+                "root_causes": 1,
+                "instrument": "1С /CheckModules",
+                "engine_parsed": false,
+                "errors": [
+                  "Процедура или функция с указанным именем не определена (Округлить)",
+                  "Процедура или функция с указанным именем не определена (Округлить)"
+                ]
+              },
+              "M": {
+                "status": "candidate_error",
+                "passed": 0,
+                "total": 0,
+                "log": "Процедура или функция с указанным именем не определена (Округлить); Процедура или функция с указанным именем не определена (Округлить)",
+                "platform_errors": [],
+                "platform_error_tests": 0,
+                "run_key": "39e2ae4476639785fe3578ce77033e42a5ebf5e540ae44f55ae1fba49900e9d6",
+                "db_touched": null,
+                "unverified_tests": 0,
+                "compile_error_lines": [
+                  25,
+                  26
+                ],
+                "compile_errors": [
+                  "Процедура или функция с указанным именем не определена (Округлить)",
+                  "Процедура или функция с указанным именем не определена (Округлить)"
+                ],
+                "entry_point": "ПересчитатьСуммыПриСменеВалюты",
+                "infra_detail": "модуль кандидата не компилируется | create=0, load=0, update=0, check=101",
+                "compiler_exit": null,
+                "band": 0
+              },
+              "O": {
+                "growth": null,
+                "p_opt": 0.0,
+                "metric": "",
+                "counts": [],
+                "sizes": [],
+                "entry_point": null,
+                "note": "замер не состоялся на размере базы 20: ",
+                "leg": "O-исп-B"
+              },
+              "P": {
+                "reason": "не измерено: модуль не дошёл до базы, модуль кандидата не компилируется | create=0, load=0, update=0, check=101",
+                "unmeasured": "candidate_error",
+                "log": "Процедура или функция с указанным именем не определена (Округлить); Процедура или функция с указанным именем не определена (Округлить)"
+              },
+              "coverage": {
+                "measured": 2,
+                "applicable": 4
+              }
+            }
+          }
+        ]
+      },
+      {
+        "task_id": "B6",
+        "model_id": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+        "model_name": "Qwen3.8 Flash Next UD-Q4_K_XL (локально)",
+        "runs": [
+          {
+            "run_index": 0,
+            "response_hash": "ce1b127409e94c8f1a184428152f71df49316ba8b321af961af876d7437493ed",
+            "scores": {
+              "S": 6,
+              "M": 0.0,
+              "O": null,
+              "P": null,
+              "Q": 3.0
+            },
+            "bands": {
+              "M": 0,
+              "P": null
+            },
+            "detail": {
+              "S": {
+                "root_causes": 1,
+                "instrument": "1С /CheckModules",
+                "engine_parsed": false,
+                "errors": [
+                  "Переменная не определена (Справочник)"
+                ]
+              },
+              "M": {
+                "status": "candidate_error",
+                "passed": 0,
+                "total": 0,
+                "log": "Переменная не определена (Справочник)",
+                "platform_errors": [],
+                "platform_error_tests": 0,
+                "run_key": "f77e9601f0b346bbf67cb0054c7af93b2de907af6559d8d8148de1a71a6b015c",
+                "db_touched": null,
+                "unverified_tests": 0,
+                "compile_error_lines": [
+                  2
+                ],
+                "compile_errors": [
+                  "Переменная не определена (Справочник)"
+                ],
+                "entry_point": "ПолучитьОборотыПродажЗаПериод",
+                "infra_detail": "модуль кандидата не компилируется | create=0, load=0, update=0, check=101",
+                "compiler_exit": null,
+                "band": 0
+              },
+              "O": {
+                "growth": null,
+                "p_opt": 0.0,
+                "metric": "",
+                "counts": [],
+                "sizes": [],
+                "entry_point": null,
+                "note": "замер не состоялся на размере базы 20: ",
+                "leg": "O-исп-B"
+              },
+              "P": {
+                "reason": "не измерено: модуль не дошёл до базы, модуль кандидата не компилируется | create=0, load=0, update=0, check=101",
+                "unmeasured": "candidate_error",
+                "log": "Переменная не определена (Справочник)"
+              },
+              "coverage": {
+                "measured": 2,
+                "applicable": 4
+              }
+            }
+          }
+        ]
+      },
+      {
+        "task_id": "B7",
+        "model_id": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+        "model_name": "Qwen3.8 Flash Next UD-Q4_K_XL (локально)",
+        "runs": [
+          {
+            "run_index": 0,
+            "response_hash": "577059f86bb740f10595724d061450678e191f22285fa0ac4ed25290bdb017eb",
+            "scores": {
+              "S": 10,
+              "M": 10.0,
+              "O": 10,
+              "P": 10.0,
+              "Q": 10.0
+            },
+            "bands": {
+              "M": 10,
+              "P": 10
+            },
+            "detail": {
+              "S": {
+                "root_causes": 0,
+                "instrument": "1С /CheckModules",
+                "engine_parsed": true,
+                "errors": []
+              },
+              "M": {
+                "status": "ok",
+                "passed": 3,
+                "total": 3,
+                "log": "",
+                "platform_errors": [],
+                "platform_error_tests": 0,
+                "run_key": "4a65be11ecadea48940c862306b53f3ff09a276bf2e6a549a40acd681cb375ca",
+                "db_touched": true,
+                "unverified_tests": 0,
+                "compile_error_lines": [],
+                "compile_errors": [],
+                "entry_point": "ПолучитьЦенуЗакупки",
+                "infra_detail": "create=0, load=0, update=0, check=0, enterprise=0",
+                "compiler_exit": null,
+                "band": 10
+              },
+              "O": {
+                "weighted": 0,
+                "count": 0,
+                "codes": [],
+                "leg": "O-авто"
+              },
+              "P": {
+                "db_touched": true,
+                "clean_share": 1.0,
+                "clean": 3,
+                "judged": 3,
+                "total": 3,
+                "unverified_tests": 0,
+                "platform_error_tests": 0,
+                "platform_errors": [],
+                "band": 10
+              },
+              "coverage": {
+                "measured": 4,
+                "applicable": 4
+              }
+            }
+          }
+        ]
+      },
+      {
+        "task_id": "B8",
+        "model_id": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+        "model_name": "Qwen3.8 Flash Next UD-Q4_K_XL (локально)",
+        "runs": [
+          {
+            "run_index": 0,
+            "response_hash": "2a64dd41ad618bbb8be3386a5f438fd880ebe5f5641afde7fac84ab56ba90aaa",
+            "scores": {
+              "S": 10,
+              "M": 0.0,
+              "O": null,
+              "P": 0.0,
+              "Q": 3.33
+            },
+            "bands": {
+              "M": 0,
+              "P": 0
+            },
+            "detail": {
+              "S": {
+                "root_causes": 0,
+                "instrument": "1С /CheckModules",
+                "engine_parsed": true,
+                "errors": []
+              },
+              "M": {
+                "status": "ok",
+                "passed": 0,
+                "total": 5,
+                "log": "тест1 ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(41)}: Ошибка при вызове метода контекста (Выполнить): {(9, 8)}: Поле не найдено \"ДвиженияТоваровОстаткиИОбороты.Номенклатура\"\n<<?>>ДвиженияТоваровОстаткиИОбороты.Номенклатура КАК Номенклатура,; тест2 ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(41)}: Ошибка при вызове метода контекста (Выполнить): {(9, 8)}: Поле не найдено \"ДвиженияТоваровОстаткиИОбороты.Номенклатура\"\n<<?>>ДвиженияТоваровОстаткиИОбороты.Номенклатура КАК Номенклатура,; тест3 ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(41)}: Ошибка при вызове метода контекста (Выполнить): {(9, 8)}: Поле не найдено \"ДвиженияТоваровОстаткиИОбороты.Номенклатура\"\n<<?>>ДвиженияТоваровОстаткиИОбороты.Номенклатура КАК Номенклатура,; тест4 ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(41)}: Ошибка при вызове метода контекста (Выполнить): {(9, 8)}: Поле не найдено \"ДвиженияТоваровОстаткиИОбороты.Номенклатура\"\n<<?>>ДвиженияТоваровОстаткиИОбороты.Номенклатура КАК Номенклатура,; тест5 ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(41)}: Ошибка при вызове метода контекста (Выполнить): {(9, 8)}: Поле не найдено \"ДвиженияТоваровОстаткиИОбороты.Номенклатура\"\n<<?>>ДвиженияТоваровОстаткиИОбороты.Номенклатура КАК Номенклатура,;",
+                "platform_errors": [
+                  "Поле не найдено",
+                  "Ошибка при вызове метода контекста (Выполнить)"
+                ],
+                "platform_error_tests": 5,
+                "run_key": "f26539310182cce45e3f75a0a22f0e93c900401d956bae8dbe3112d35e3af436",
+                "db_touched": false,
+                "unverified_tests": 0,
+                "compile_error_lines": [],
+                "compile_errors": [],
+                "entry_point": "ПолучитьОстаткиТоваров",
+                "infra_detail": "create=0, load=0, update=0, check=0, enterprise=0",
+                "compiler_exit": null,
+                "band": 0
+              },
+              "O": {
+                "growth": null,
+                "p_opt": 0.0,
+                "metric": "",
+                "counts": [],
+                "sizes": [],
+                "entry_point": null,
+                "note": "замер не состоялся на размере базы 20: КЛИЕНТ_ИСКЛЮЧЕНИЕ: {ОбщийМодуль.КодКандидата.Модуль(41)}: Ошибка при вызове метода контекста (Выполнить): {(9, 8)}: Поле",
+                "leg": "O-исп-B"
+              },
+              "P": {
+                "db_touched": false,
+                "clean_share": 0.0,
+                "clean": 0,
+                "judged": 5,
+                "total": 5,
+                "unverified_tests": 0,
+                "platform_error_tests": 5,
+                "platform_errors": [
+                  "Поле не найдено",
+                  "Ошибка при вызове метода контекста (Выполнить)"
+                ],
+                "band": 0
+              },
+              "coverage": {
+                "measured": 3,
+                "applicable": 4
+              }
+            }
+          }
+        ]
+      },
+      {
+        "task_id": "B9",
+        "model_id": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+        "model_name": "Qwen3.8 Flash Next UD-Q4_K_XL (локально)",
+        "runs": [
+          {
+            "run_index": 0,
+            "response_hash": "6b5af2bf43ac342e63efd29f237d40fd7e0deef27920a8438638284652fda10e",
+            "scores": {
+              "S": 10,
+              "M": 10.0,
+              "O": 10,
+              "P": 10.0,
+              "Q": 10.0
+            },
+            "bands": {
+              "M": 10,
+              "P": 10
+            },
+            "detail": {
+              "S": {
+                "root_causes": 0,
+                "instrument": "1С /CheckModules",
+                "engine_parsed": true,
+                "errors": []
+              },
+              "M": {
+                "status": "ok",
+                "passed": 2,
+                "total": 2,
+                "log": "",
+                "platform_errors": [],
+                "platform_error_tests": 0,
+                "run_key": "ba0c3361d054a5d3f3deb3514c5d328779320734fce654ddd782682effe6f4d1",
+                "db_touched": true,
+                "unverified_tests": 0,
+                "compile_error_lines": [],
+                "compile_errors": [],
+                "entry_point": "СводТоваров",
+                "infra_detail": "create=0, load=0, update=0, check=0, enterprise=0",
+                "compiler_exit": null,
+                "band": 10
+              },
+              "O": {
+                "weighted": 0,
+                "count": 0,
+                "codes": [],
+                "leg": "O-авто"
+              },
+              "P": {
+                "db_touched": true,
+                "clean_share": 1.0,
+                "clean": 2,
+                "judged": 2,
+                "total": 2,
+                "unverified_tests": 0,
+                "platform_error_tests": 0,
+                "platform_errors": [],
+                "band": 10
+              },
+              "coverage": {
+                "measured": 4,
+                "applicable": 4
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

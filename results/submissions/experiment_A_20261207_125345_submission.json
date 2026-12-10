@@ -1,0 +1,905 @@
+{
+  "schema_version": 1,
+  "prism_version": "1.10.0",
+  "created": "2026-12-10T08:19:14.704043",
+  "experiment_id": "experiment_A_20261207_125345",
+  "compat_hash": "81a97669b66f7318e1fe0ea7a5f2423cc38a704401b1b7573868b1a9157e98e2",
+  "versions": {
+    "constitution": "1.3.0",
+    "protocol": "1.4.0",
+    "runner": "local",
+    "syntax_analyzer": null
+  },
+  "models": [
+    "Qwen3.8 Flash Next UD-Q4_K_XL (локально)"
+  ],
+  "result": {
+    "experiment_id": "experiment_A_20261207_125345",
+    "evaluator_id": "auto_l1",
+    "edition": "core",
+    "leaderboard_view": "quality",
+    "runner": "local",
+    "syntax_analyzer": null,
+    "protocol_version": "1.4.0",
+    "constitution_version": "1.3.0",
+    "tasks": [
+      {
+        "task_id": "A10",
+        "model_id": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+        "model_name": "Qwen3.8 Flash Next UD-Q4_K_XL (локально)",
+        "runs": [
+          {
+            "run_index": 0,
+            "response_hash": "ede14ee62bbe071c2ede864579d2d0215d5ae2a5121c0d5446a7065675a6c4ec",
+            "scores": {
+              "S": null,
+              "M": 0.0,
+              "O": null,
+              "P": null,
+              "Q": 0.0
+            },
+            "bands": {
+              "M": 0,
+              "P": null
+            },
+            "detail": {
+              "S": {
+                "reason": "BSL LS недоступен — не найден java 21+ — задайте PRISM_JAVA"
+              },
+              "M": {
+                "executed": true,
+                "passed": 0,
+                "total": 10,
+                "entry_point": "ОбъединитьИОтсортировать",
+                "errors": [
+                  "PRISM_ERR 0 {Модуль D:\\git\\prism\\work\\experiment_A_20261207_125345\\A10\\qwen3.8-flash-next-unsloth-ud-q4_k_xl\\run0\\cand.test.os / Ошибка в строке: 16 / Метод объекта не обнаружен (Сортировать)}",
+                  "PRISM_ERR 1 {Модуль D:\\git\\prism\\work\\experiment_A_20261207_125345\\A10\\qwen3.8-flash-next-unsloth-ud-q4_k_xl\\run0\\cand.test.os / Ошибка в строке: 16 / Метод объекта не обнаружен (Сортировать)}",
+                  "PRISM_ERR 2 {Модуль D:\\git\\prism\\work\\experiment_A_20261207_125345\\A10\\qwen3.8-flash-next-unsloth-ud-q4_k_xl\\run0\\cand.test.os / Ошибка в строке: 16 / Метод объекта не обнаружен (Сортировать)}",
+                  "PRISM_ERR 3 {Модуль D:\\git\\prism\\work\\experiment_A_20261207_125345\\A10\\qwen3.8-flash-next-unsloth-ud-q4_k_xl\\run0\\cand.test.os / Ошибка в строке: 16 / Метод объекта не обнаружен (Сортировать)}",
+                  "PRISM_ERR 4 {Модуль D:\\git\\prism\\work\\experiment_A_20261207_125345\\A10\\qwen3.8-flash-next-unsloth-ud-q4_k_xl\\run0\\cand.test.os / Ошибка в строке: 16 / Метод объекта не обнаружен (Сортировать)}",
+                  "PRISM_ERR 5 {Модуль D:\\git\\prism\\work\\experiment_A_20261207_125345\\A10\\qwen3.8-flash-next-unsloth-ud-q4_k_xl\\run0\\cand.test.os / Ошибка в строке: 16 / Метод объекта не обнаружен (Сортировать)}",
+                  "PRISM_ERR 6 {Модуль D:\\git\\prism\\work\\experiment_A_20261207_125345\\A10\\qwen3.8-flash-next-unsloth-ud-q4_k_xl\\run0\\cand.test.os / Ошибка в строке: 16 / Метод объекта не обнаружен (Сортировать)}",
+                  "PRISM_ERR 7 {Модуль D:\\git\\prism\\work\\experiment_A_20261207_125345\\A10\\qwen3.8-flash-next-unsloth-ud-q4_k_xl\\run0\\cand.test.os / Ошибка в строке: 16 / Метод объекта не обнаружен (Сортировать)}",
+                  "PRISM_ERR 8 {Модуль D:\\git\\prism\\work\\experiment_A_20261207_125345\\A10\\qwen3.8-flash-next-unsloth-ud-q4_k_xl\\run0\\cand.test.os / Ошибка в строке: 16 / Метод объекта не обнаружен (Сортировать)}",
+                  "PRISM_ERR 9 {Модуль D:\\git\\prism\\work\\experiment_A_20261207_125345\\A10\\qwen3.8-flash-next-unsloth-ud-q4_k_xl\\run0\\cand.test.os / Ошибка в строке: 16 / Метод объекта не обнаружен (Сортировать)}"
+                ],
+                "band": 0
+              },
+              "O": {
+                "growth": null,
+                "p_opt": 1.0,
+                "ops": [],
+                "sizes": [],
+                "entry_point": "ОбъединитьИОтсортировать",
+                "note": "не исполнился на размере 400: место не определилось · Метод объекта не обнаружен (Сортировать)",
+                "fail_size": 400,
+                "fail_line": null,
+                "fail_message": "Метод объекта не обнаружен (Сортировать)",
+                "leg": "O-исп"
+              },
+              "coverage": {
+                "measured": 1,
+                "applicable": 3
+              }
+            }
+          }
+        ]
+      },
+      {
+        "task_id": "A11",
+        "model_id": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+        "model_name": "Qwen3.8 Flash Next UD-Q4_K_XL (локально)",
+        "runs": [
+          {
+            "run_index": 0,
+            "response_hash": "106ac2e93c514968e1352cdab7101ee915809156193cd03c568bd993bafb063d",
+            "scores": {
+              "S": null,
+              "M": 8.3,
+              "O": 10,
+              "P": null,
+              "Q": 9.15
+            },
+            "bands": {
+              "M": 6,
+              "P": null
+            },
+            "detail": {
+              "S": {
+                "reason": "BSL LS недоступен — не найден java 21+ — задайте PRISM_JAVA"
+              },
+              "M": {
+                "executed": true,
+                "passed": 10,
+                "total": 12,
+                "entry_point": "РабочиеДни",
+                "errors": [
+                  "PRISM_FAIL 7",
+                  "PRISM_FAIL 11"
+                ],
+                "band": 6
+              },
+              "O": {
+                "growth": 0.0,
+                "p_opt": 0.0,
+                "ops": [
+                  94,
+                  53,
+                  114,
+                  94
+                ],
+                "sizes": [
+                  500,
+                  1000,
+                  2000,
+                  4000
+                ],
+                "entry_point": "РабочиеДни",
+                "note": "",
+                "fail_size": null,
+                "fail_line": null,
+                "fail_message": "",
+                "leg": "O-исп"
+              },
+              "coverage": {
+                "measured": 2,
+                "applicable": 3
+              }
+            }
+          }
+        ]
+      },
+      {
+        "task_id": "A12",
+        "model_id": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+        "model_name": "Qwen3.8 Flash Next UD-Q4_K_XL (локально)",
+        "runs": [
+          {
+            "run_index": 0,
+            "response_hash": "25480e807d727f7d1abca2272b98fde18b8fe70094a9eacc89297694a808b8b0",
+            "scores": {
+              "S": null,
+              "M": 10.0,
+              "O": 10,
+              "P": null,
+              "Q": 10.0
+            },
+            "bands": {
+              "M": 10,
+              "P": null
+            },
+            "detail": {
+              "S": {
+                "reason": "BSL LS недоступен — не найден java 21+ — задайте PRISM_JAVA"
+              },
+              "M": {
+                "executed": true,
+                "passed": 10,
+                "total": 10,
+                "entry_point": "УдалитьЗначенияИзМассива",
+                "errors": [],
+                "band": 10
+              },
+              "O": {
+                "growth": 1.0,
+                "p_opt": 1.0,
+                "ops": [
+                  2004,
+                  4004,
+                  8004,
+                  16004
+                ],
+                "sizes": [
+                  500,
+                  1000,
+                  2000,
+                  4000
+                ],
+                "entry_point": "УдалитьЗначенияИзМассива",
+                "note": "",
+                "fail_size": null,
+                "fail_line": null,
+                "fail_message": "",
+                "leg": "O-исп"
+              },
+              "coverage": {
+                "measured": 2,
+                "applicable": 3
+              }
+            }
+          }
+        ]
+      },
+      {
+        "task_id": "A13",
+        "model_id": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+        "model_name": "Qwen3.8 Flash Next UD-Q4_K_XL (локально)",
+        "runs": [
+          {
+            "run_index": 0,
+            "response_hash": "4e5aca5968f87ddff5a08c2043e71242ed520a05029dc7822294e05e5411ea99",
+            "scores": {
+              "S": null,
+              "M": 10.0,
+              "O": 10,
+              "P": null,
+              "Q": 10.0
+            },
+            "bands": {
+              "M": 10,
+              "P": null
+            },
+            "detail": {
+              "S": {
+                "reason": "BSL LS недоступен — не найден java 21+ — задайте PRISM_JAVA"
+              },
+              "M": {
+                "executed": true,
+                "passed": 11,
+                "total": 11,
+                "entry_point": "МаксимальнаяСуммаНепрерывногоПодмассива",
+                "errors": [],
+                "band": 10
+              },
+              "O": {
+                "growth": 1.0,
+                "p_opt": 1.0,
+                "ops": [
+                  2421,
+                  4817,
+                  9628,
+                  19246
+                ],
+                "sizes": [
+                  200,
+                  400,
+                  800,
+                  1600
+                ],
+                "entry_point": "МаксимальнаяСуммаНепрерывногоПодмассива",
+                "note": "",
+                "fail_size": null,
+                "fail_line": null,
+                "fail_message": "",
+                "leg": "O-исп"
+              },
+              "coverage": {
+                "measured": 2,
+                "applicable": 3
+              }
+            }
+          }
+        ]
+      },
+      {
+        "task_id": "A14",
+        "model_id": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+        "model_name": "Qwen3.8 Flash Next UD-Q4_K_XL (локально)",
+        "runs": [
+          {
+            "run_index": 0,
+            "response_hash": "d35ee1b13e15943259662185a4ddc575631049320a7b57c98baef5d1d84847e2",
+            "scores": {
+              "S": null,
+              "M": 0.0,
+              "O": null,
+              "P": null,
+              "Q": 0.0
+            },
+            "bands": {
+              "M": 0,
+              "P": null
+            },
+            "detail": {
+              "S": {
+                "reason": "BSL LS недоступен — не найден java 21+ — задайте PRISM_JAVA"
+              },
+              "M": {
+                "executed": true,
+                "passed": 0,
+                "total": 9,
+                "entry_point": "ПеревернутьСлова",
+                "errors": [
+                  "PRISM_ERR 0 {Модуль D:\\git\\prism\\work\\experiment_A_20261207_125345\\A14\\qwen3.8-flash-next-unsloth-ud-q4_k_xl\\run0\\cand.test.os / Ошибка в строке: 8 / Метод объекта не обнаружен (ОбратныйПорядок)}",
+                  "PRISM_ERR 1 {Модуль D:\\git\\prism\\work\\experiment_A_20261207_125345\\A14\\qwen3.8-flash-next-unsloth-ud-q4_k_xl\\run0\\cand.test.os / Ошибка в строке: 8 / Метод объекта не обнаружен (ОбратныйПорядок)}",
+                  "PRISM_ERR 2 {Модуль D:\\git\\prism\\work\\experiment_A_20261207_125345\\A14\\qwen3.8-flash-next-unsloth-ud-q4_k_xl\\run0\\cand.test.os / Ошибка в строке: 8 / Метод объекта не обнаружен (ОбратныйПорядок)}",
+                  "PRISM_ERR 3 {Модуль D:\\git\\prism\\work\\experiment_A_20261207_125345\\A14\\qwen3.8-flash-next-unsloth-ud-q4_k_xl\\run0\\cand.test.os / Ошибка в строке: 8 / Метод объекта не обнаружен (ОбратныйПорядок)}",
+                  "PRISM_ERR 4 {Модуль D:\\git\\prism\\work\\experiment_A_20261207_125345\\A14\\qwen3.8-flash-next-unsloth-ud-q4_k_xl\\run0\\cand.test.os / Ошибка в строке: 8 / Метод объекта не обнаружен (ОбратныйПорядок)}",
+                  "PRISM_ERR 5 {Модуль D:\\git\\prism\\work\\experiment_A_20261207_125345\\A14\\qwen3.8-flash-next-unsloth-ud-q4_k_xl\\run0\\cand.test.os / Ошибка в строке: 8 / Метод объекта не обнаружен (ОбратныйПорядок)}",
+                  "PRISM_ERR 6 {Модуль D:\\git\\prism\\work\\experiment_A_20261207_125345\\A14\\qwen3.8-flash-next-unsloth-ud-q4_k_xl\\run0\\cand.test.os / Ошибка в строке: 8 / Метод объекта не обнаружен (ОбратныйПорядок)}",
+                  "PRISM_ERR 7 {Модуль D:\\git\\prism\\work\\experiment_A_20261207_125345\\A14\\qwen3.8-flash-next-unsloth-ud-q4_k_xl\\run0\\cand.test.os / Ошибка в строке: 8 / Метод объекта не обнаружен (ОбратныйПорядок)}",
+                  "PRISM_ERR 8 {Модуль D:\\git\\prism\\work\\experiment_A_20261207_125345\\A14\\qwen3.8-flash-next-unsloth-ud-q4_k_xl\\run0\\cand.test.os / Ошибка в строке: 8 / Метод объекта не обнаружен (ОбратныйПорядок)}"
+                ],
+                "band": 0
+              },
+              "O": {
+                "growth": null,
+                "p_opt": 1.0,
+                "ops": [],
+                "sizes": [],
+                "entry_point": "ПеревернутьСлова",
+                "note": "не исполнился на размере 200: место не определилось · Метод объекта не обнаружен (ОбратныйПорядок)",
+                "fail_size": 200,
+                "fail_line": null,
+                "fail_message": "Метод объекта не обнаружен (ОбратныйПорядок)",
+                "leg": "O-исп"
+              },
+              "coverage": {
+                "measured": 1,
+                "applicable": 3
+              }
+            }
+          }
+        ]
+      },
+      {
+        "task_id": "A15",
+        "model_id": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+        "model_name": "Qwen3.8 Flash Next UD-Q4_K_XL (локально)",
+        "runs": [
+          {
+            "run_index": 0,
+            "response_hash": "d7d000f2e0ad4f2dd82dc6784396765e3ae4220519cdba62787d62117eebeb26",
+            "scores": {
+              "S": null,
+              "M": 0.0,
+              "O": null,
+              "P": null,
+              "Q": 0.0
+            },
+            "bands": {
+              "M": 0,
+              "P": null
+            },
+            "detail": {
+              "S": {
+                "reason": "BSL LS недоступен — не найден java 21+ — задайте PRISM_JAVA"
+              },
+              "M": {
+                "executed": false,
+                "passed": 0,
+                "total": 11,
+                "entry_point": "СтепеньПоМодулю",
+                "errors": [
+                  "исчерпан бюджет процессорного времени — код слишком медленный"
+                ],
+                "band": 0
+              },
+              "O": {
+                "growth": null,
+                "p_opt": 0.0,
+                "ops": [],
+                "sizes": [],
+                "entry_point": "СтепеньПоМодулю",
+                "note": "бюджет процессорного времени исчерпан уже на размере 1000",
+                "fail_size": null,
+                "fail_line": null,
+                "fail_message": "",
+                "leg": "O-исп"
+              },
+              "coverage": {
+                "measured": 1,
+                "applicable": 3
+              }
+            }
+          }
+        ]
+      },
+      {
+        "task_id": "A1",
+        "model_id": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+        "model_name": "Qwen3.8 Flash Next UD-Q4_K_XL (локально)",
+        "runs": [
+          {
+            "run_index": 0,
+            "response_hash": "3bd5329b760cc939a5b159bba57f78e80892d564cb087fef276a0e3dcd55780f",
+            "scores": {
+              "S": null,
+              "M": 0.0,
+              "O": null,
+              "P": null,
+              "Q": 0.0
+            },
+            "bands": {
+              "M": 0,
+              "P": null
+            },
+            "detail": {
+              "S": {
+                "reason": "BSL LS недоступен — не найден java 21+ — задайте PRISM_JAVA"
+              },
+              "M": {
+                "executed": false,
+                "passed": 0,
+                "total": 3,
+                "entry_point": "ГруппироватьТаблицуЗначений",
+                "errors": [
+                  "compile_error: {Модуль D:\\git\\prism\\work\\experiment_A_20261207_125345\\A1\\qwen3.8-flash-next-unsloth-ud-q4_k_xl\\run0\\cand.test.os / Ошибка в строке: 7,47 / Ошибка в выражении}"
+                ],
+                "band": 0
+              },
+              "O": {
+                "growth": null,
+                "p_opt": 1.0,
+                "ops": [],
+                "sizes": [],
+                "entry_point": "ГруппироватьТаблицуЗначений",
+                "note": "не исполнился на размере 200: место не определилось · Ошибка в выражении",
+                "fail_size": 200,
+                "fail_line": null,
+                "fail_message": "Ошибка в выражении",
+                "leg": "O-исп"
+              },
+              "coverage": {
+                "measured": 1,
+                "applicable": 3
+              }
+            }
+          }
+        ]
+      },
+      {
+        "task_id": "A2",
+        "model_id": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+        "model_name": "Qwen3.8 Flash Next UD-Q4_K_XL (локально)",
+        "runs": [
+          {
+            "run_index": 0,
+            "response_hash": "051a5e4484a2ea42f246efbcbdd733cba39d85ab5d8d2956830b53be025a7141",
+            "scores": {
+              "S": null,
+              "M": 2.0,
+              "O": null,
+              "P": null,
+              "Q": 2.0
+            },
+            "bands": {
+              "M": 2,
+              "P": null
+            },
+            "detail": {
+              "S": {
+                "reason": "BSL LS недоступен — не найден java 21+ — задайте PRISM_JAVA"
+              },
+              "M": {
+                "executed": true,
+                "passed": 1,
+                "total": 5,
+                "entry_point": "ВыделитьУникальныеЭлементы",
+                "errors": [
+                  "PRISM_FAIL 0",
+                  "PRISM_FAIL 2",
+                  "PRISM_FAIL 3",
+                  "PRISM_FAIL 4"
+                ],
+                "band": 2
+              },
+              "O": {
+                "growth": 1.0,
+                "p_opt": 1.0,
+                "ops": [
+                  2604,
+                  5204,
+                  10404,
+                  20804
+                ],
+                "sizes": [
+                  200,
+                  400,
+                  800,
+                  1600
+                ],
+                "entry_point": "ВыделитьУникальныеЭлементы",
+                "note": "оптимальность не оцениваем — задача не решена (M<5)",
+                "fail_size": null,
+                "fail_line": null,
+                "fail_message": "",
+                "leg": "O-исп",
+                "gated_by_m": true
+              },
+              "coverage": {
+                "measured": 1,
+                "applicable": 3
+              }
+            }
+          }
+        ]
+      },
+      {
+        "task_id": "A3",
+        "model_id": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+        "model_name": "Qwen3.8 Flash Next UD-Q4_K_XL (локально)",
+        "runs": [
+          {
+            "run_index": 0,
+            "response_hash": "bf09017974dd628be4d6f92b59e6288264e27a2683217147e891d4f19c2477a9",
+            "scores": {
+              "S": null,
+              "M": 0.0,
+              "O": null,
+              "P": null,
+              "Q": 0.0
+            },
+            "bands": {
+              "M": 0,
+              "P": null
+            },
+            "detail": {
+              "S": {
+                "reason": "BSL LS недоступен — не найден java 21+ — задайте PRISM_JAVA"
+              },
+              "M": {
+                "executed": false,
+                "passed": 0,
+                "total": 6,
+                "entry_point": "ОбъединитьИнтервалы_МеньшеИлиРавно",
+                "errors": [
+                  "compile_error: {Модуль D:\\git\\prism\\work\\experiment_A_20261207_125345\\A3\\qwen3.8-flash-next-unsloth-ud-q4_k_xl\\run0\\cand.test.os / Ошибка в строке: 166,53 / Недостаточно фактических параметров}"
+                ],
+                "band": 0
+              },
+              "O": {
+                "growth": null,
+                "p_opt": 1.1,
+                "ops": [],
+                "sizes": [],
+                "entry_point": "ОбъединитьИнтервалы_МеньшеИлиРавно",
+                "note": "не исполнился на размере 200: место не определилось · Недостаточно фактических параметров",
+                "fail_size": 200,
+                "fail_line": null,
+                "fail_message": "Недостаточно фактических параметров",
+                "leg": "O-исп"
+              },
+              "coverage": {
+                "measured": 1,
+                "applicable": 3
+              }
+            }
+          }
+        ]
+      },
+      {
+        "task_id": "A4",
+        "model_id": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+        "model_name": "Qwen3.8 Flash Next UD-Q4_K_XL (локально)",
+        "runs": [
+          {
+            "run_index": 0,
+            "response_hash": "996524afea8de2fb69d4097a06198bcfdc0f2033bc6844b94eb7278aac3fff25",
+            "scores": {
+              "S": null,
+              "M": 10.0,
+              "O": 10,
+              "P": null,
+              "Q": 10.0
+            },
+            "bands": {
+              "M": 10,
+              "P": null
+            },
+            "detail": {
+              "S": {
+                "reason": "BSL LS недоступен — не найден java 21+ — задайте PRISM_JAVA"
+              },
+              "M": {
+                "executed": true,
+                "passed": 6,
+                "total": 6,
+                "entry_point": "СкользящиеСредние",
+                "errors": [],
+                "band": 10
+              },
+              "O": {
+                "growth": 1.0,
+                "p_opt": 1.0,
+                "ops": [
+                  1560,
+                  3110,
+                  6210,
+                  12410
+                ],
+                "sizes": [
+                  200,
+                  400,
+                  800,
+                  1600
+                ],
+                "entry_point": "СкользящиеСредние",
+                "note": "",
+                "fail_size": null,
+                "fail_line": null,
+                "fail_message": "",
+                "leg": "O-исп"
+              },
+              "coverage": {
+                "measured": 2,
+                "applicable": 3
+              }
+            }
+          }
+        ]
+      },
+      {
+        "task_id": "A5",
+        "model_id": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+        "model_name": "Qwen3.8 Flash Next UD-Q4_K_XL (локально)",
+        "runs": [
+          {
+            "run_index": 0,
+            "response_hash": "750bd4a580995e7ab155cc266a23145a7c163079066fcacd47eb20d5044d1449",
+            "scores": {
+              "S": null,
+              "M": 0.0,
+              "O": null,
+              "P": null,
+              "Q": 0.0
+            },
+            "bands": {
+              "M": 0,
+              "P": null
+            },
+            "detail": {
+              "S": {
+                "reason": "BSL LS недоступен — не найден java 21+ — задайте PRISM_JAVA"
+              },
+              "M": {
+                "executed": false,
+                "passed": 0,
+                "total": 4,
+                "entry_point": "ПодсчитатьСлова",
+                "errors": [
+                  "compile_error: {Модуль D:\\git\\prism\\work\\experiment_A_20261207_125345\\A5\\qwen3.8-flash-next-unsloth-ud-q4_k_xl\\run0\\cand.test.os / Ошибка в строке: 10,23 / Неизвестный символ: Длина}"
+                ],
+                "band": 0
+              },
+              "O": {
+                "growth": null,
+                "p_opt": 1.0,
+                "ops": [],
+                "sizes": [],
+                "entry_point": "ПодсчитатьСлова",
+                "note": "не исполнился на размере 300: место не определилось · Неизвестный символ: Длина",
+                "fail_size": 300,
+                "fail_line": null,
+                "fail_message": "Неизвестный символ: Длина",
+                "leg": "O-исп"
+              },
+              "coverage": {
+                "measured": 1,
+                "applicable": 3
+              }
+            }
+          }
+        ]
+      },
+      {
+        "task_id": "A6",
+        "model_id": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+        "model_name": "Qwen3.8 Flash Next UD-Q4_K_XL (локально)",
+        "runs": [
+          {
+            "run_index": 0,
+            "response_hash": "128b1c44c03713a569d918068b946261b3a04b5bfee45f679a7862fb8b42e88d",
+            "scores": {
+              "S": null,
+              "M": 10.0,
+              "O": 10,
+              "P": null,
+              "Q": 10.0
+            },
+            "bands": {
+              "M": 10,
+              "P": null
+            },
+            "detail": {
+              "S": {
+                "reason": "BSL LS недоступен — не найден java 21+ — задайте PRISM_JAVA"
+              },
+              "M": {
+                "executed": true,
+                "passed": 7,
+                "total": 7,
+                "entry_point": "РедакционноеРасстояниеЛевенштейна",
+                "errors": [],
+                "band": 10
+              },
+              "O": {
+                "growth": 1.8,
+                "p_opt": 2.0,
+                "ops": [
+                  378,
+                  680,
+                  1079,
+                  1567
+                ],
+                "sizes": [
+                  5,
+                  7,
+                  9,
+                  11
+                ],
+                "entry_point": "РедакционноеРасстояниеЛевенштейна",
+                "note": "",
+                "fail_size": null,
+                "fail_line": null,
+                "fail_message": "",
+                "leg": "O-исп"
+              },
+              "coverage": {
+                "measured": 2,
+                "applicable": 3
+              }
+            }
+          }
+        ]
+      },
+      {
+        "task_id": "A7",
+        "model_id": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+        "model_name": "Qwen3.8 Flash Next UD-Q4_K_XL (локально)",
+        "runs": [
+          {
+            "run_index": 0,
+            "response_hash": "d69cf92046c8f24d9d638ac14de0f9552aceef547cabc94adfcbbe9154ff6f94",
+            "scores": {
+              "S": null,
+              "M": 10.0,
+              "O": 4,
+              "P": null,
+              "Q": 7.0
+            },
+            "bands": {
+              "M": 10,
+              "P": null
+            },
+            "detail": {
+              "S": {
+                "reason": "BSL LS недоступен — не найден java 21+ — задайте PRISM_JAVA"
+              },
+              "M": {
+                "executed": true,
+                "passed": 6,
+                "total": 6,
+                "entry_point": "RLEСжатие",
+                "errors": [],
+                "band": 10
+              },
+              "O": {
+                "growth": 1.96,
+                "p_opt": 1.0,
+                "ops": [
+                  158511,
+                  607211,
+                  2338648,
+                  9366008
+                ],
+                "sizes": [
+                  300,
+                  600,
+                  1200,
+                  2400
+                ],
+                "entry_point": "RLEСжатие",
+                "note": "",
+                "fail_size": null,
+                "fail_line": null,
+                "fail_message": "",
+                "leg": "O-исп"
+              },
+              "coverage": {
+                "measured": 2,
+                "applicable": 3
+              }
+            }
+          }
+        ]
+      },
+      {
+        "task_id": "A8",
+        "model_id": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+        "model_name": "Qwen3.8 Flash Next UD-Q4_K_XL (локально)",
+        "runs": [
+          {
+            "run_index": 0,
+            "response_hash": "0ae30f886f9673e1d8dea5e824110194dbc0c183a82843055c044afb12448ebf",
+            "scores": {
+              "S": null,
+              "M": 0.0,
+              "O": null,
+              "P": null,
+              "Q": 0.0
+            },
+            "bands": {
+              "M": 0,
+              "P": null
+            },
+            "detail": {
+              "S": {
+                "reason": "BSL LS недоступен — не найден java 21+ — задайте PRISM_JAVA"
+              },
+              "M": {
+                "executed": false,
+                "passed": 0,
+                "total": 7,
+                "entry_point": "ЯвляетсяАнаграммой",
+                "errors": [
+                  "compile_error: {Модуль D:\\git\\prism\\work\\experiment_A_20261207_125345\\A8\\qwen3.8-flash-next-unsloth-ud-q4_k_xl\\run0\\cand.test.os / Ошибка в строке: 6,12 / Неизвестный символ: Верх}"
+                ],
+                "band": 0
+              },
+              "O": {
+                "growth": null,
+                "p_opt": 1.0,
+                "ops": [],
+                "sizes": [],
+                "entry_point": "ЯвляетсяАнаграммой",
+                "note": "не исполнился на размере 500: место не определилось · Неизвестный символ: Верх",
+                "fail_size": 500,
+                "fail_line": null,
+                "fail_message": "Неизвестный символ: Верх",
+                "leg": "O-исп"
+              },
+              "coverage": {
+                "measured": 1,
+                "applicable": 3
+              }
+            }
+          }
+        ]
+      },
+      {
+        "task_id": "A9",
+        "model_id": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+        "model_name": "Qwen3.8 Flash Next UD-Q4_K_XL (локально)",
+        "runs": [
+          {
+            "run_index": 0,
+            "response_hash": "8bc4ecea75dd3ef9863e2ba47b97d934f409042c8c73c3745acc81eddefd72c7",
+            "scores": {
+              "S": null,
+              "M": 0.0,
+              "O": null,
+              "P": null,
+              "Q": 0.0
+            },
+            "bands": {
+              "M": 0,
+              "P": null
+            },
+            "detail": {
+              "S": {
+                "reason": "BSL LS недоступен — не найден java 21+ — задайте PRISM_JAVA"
+              },
+              "M": {
+                "executed": false,
+                "passed": 0,
+                "total": 6,
+                "entry_point": "ПростыеЧислаДоГраницы",
+                "errors": [
+                  "compile_error: {Модуль D:\\git\\prism\\work\\experiment_A_20261207_125345\\A9\\qwen3.8-flash-next-unsloth-ud-q4_k_xl\\run0\\cand.test.os / Ошибка в строке: 18,38 / Ожидается символ: Цикл}"
+                ],
+                "band": 0
+              },
+              "O": {
+                "growth": null,
+                "p_opt": 1.0,
+                "ops": [],
+                "sizes": [],
+                "entry_point": "ПростыеЧислаДоГраницы",
+                "note": "не исполнился на размере 2000: место не определилось · Ожидается символ: Цикл",
+                "fail_size": 2000,
+                "fail_line": null,
+                "fail_message": "Ожидается символ: Цикл",
+                "leg": "O-исп"
+              },
+              "coverage": {
+                "measured": 1,
+                "applicable": 3
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
